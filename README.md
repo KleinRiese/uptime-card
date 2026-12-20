@@ -1,11 +1,5 @@
 <h1 align="center">Uptime Card</h1>
 
-<p align="center">
-  <a href="https://www.buymeacoffee.com/kleinriese">
-    <img src="https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow" />
-  </a>
-</p>
-
 <p align="center">A minimalist card inspired by the <a href="https://www.redditstatus.com">reddit status</a> UI to display binary sensors in a nice way.</p>
 
 <p align="center">
