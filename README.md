@@ -1,16 +1,7 @@
 <h1 align="center">Uptime Card</h1>
 
 <p align="center">
-  <a href="https://github.com/custom-components/hacs">
-    <img src="https://img.shields.io/badge/HACS-Default-orange.svg" />
-  </a>
-  <a href="https://github.com/dylandoamaral/uptime-card">
-    <img src="https://img.shields.io/github/v/release/dylandoamaral/uptime-card" />
-  </a>
-  <a href="https://github.com/dylandoamaral/uptime-card">
-    <img src="https://img.shields.io/github/commit-activity/m/dylandoamaral/uptime-card" />
-  </a>
-  <a href="https://www.buymeacoffee.com/dylandoamaral">
+  <a href="https://www.buymeacoffee.com/kleinriese">
     <img src="https://img.shields.io/badge/buy%20me%20a%20coffee-donate-yellow" />
   </a>
 </p>
@@ -20,6 +11,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/dylandoamaral/uptime-card/main/images/showcase.png" />
 </p>
+
+Intro: this is a fork of https://github.com/dylandoamaral/uptime-card, so most of credits goes to him.
+I just adopted it to work with HA2026.12
 
 ## Install 🏠
 
