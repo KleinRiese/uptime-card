@@ -3,11 +3,13 @@
 <p align="center">A minimalist card inspired by the <a href="https://www.redditstatus.com">reddit status</a> UI to display binary sensors in a nice way.</p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dylandoamaral/uptime-card/main/images/showcase.png" />
+  This is a fork of uptime-card, so most of the credit goes to the original author.
+  I just adapted it to work with HA 2026.12.
 </p>
 
-Intro: this is a fork of https://github.com/dylandoamaral/uptime-card, so most of credits goes to him.
-I just adopted it to work with HA2026.12
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dylandoamaral/uptime-card/main/images/showcase.png" />
+</p>
 
 ## Install 🏠
 
